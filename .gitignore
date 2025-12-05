@@ -1,0 +1,39 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+node_modules/
+.DS_Store
+
+# Backend
+backend/.env
+backend/__pycache__/
+backend/*.pyc
+backend/uploads/
+backend/faiss_index/
+backend/.ipynb_checkpoints/
+backend/venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
